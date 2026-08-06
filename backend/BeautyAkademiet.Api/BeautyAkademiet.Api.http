@@ -1,0 +1,6 @@
+@BeautyAkademiet.Api_HostAddress = http://localhost:5263
+
+GET {{BeautyAkademiet.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

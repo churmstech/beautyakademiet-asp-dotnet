@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title description">
+  <title id="title">Beauty Akademiet focus placeholder</title>
+  <desc id="description">Abstract skin care bottles and leaves on a soft teal background.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf7f5"/>
+      <stop offset="1" stop-color="#b8ded8"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d8ece9"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="24" fill="url(#background)"/>
+  <circle cx="112" cy="88" r="54" fill="#fff" opacity=".42"/>
+  <circle cx="542" cy="332" r="74" fill="#fff" opacity=".3"/>
+  <path d="M98 310c70-104 130-87 158-55-70 3-117 24-158 55Z" fill="#4f9f92"/>
+  <path d="M542 116c-64 2-99 31-112 72 61-9 92-34 112-72Z" fill="#6db4a9"/>
+  <path d="M489 96c-8 47-3 82 18 112" fill="none" stroke="#397e74" stroke-width="7" stroke-linecap="round"/>
+  <rect x="252" y="111" width="136" height="223" rx="26" fill="url(#bottle)" stroke="#70aa9f" stroke-width="5"/>
+  <rect x="278" y="68" width="84" height="55" rx="10" fill="#397e74"/>
+  <path d="M320 164c-36 43-42 75 0 108 42-33 36-65 0-108Z" fill="#69b8ab"/>
+  <path d="M320 181v71" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <text x="320" y="306" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#2f7066">BEAUTY FOCUS</text>
+</svg>
